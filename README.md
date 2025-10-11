@@ -1,10 +1,10 @@
 # Hi there! 👋
 
-I'm **@Schuetze1000**, a 22-year-old dual cybersecurity student at the Cooperative State University Mannheim. I'm passionate about programming, cybersecurity, and exploring the cutting edge of AI.
+I'm **@Schuetze1000**, a 22-year-old **Infrastructure Automation Engineer**. I'm passionate about programming, cybersecurity, and exploring the cutting edge of AI.
 
 ## 🚀 Projects & Achievements
 
-- **TheStudentMaster**: I've been working on this project for over a year now – it's a labor of love and innovation. Check it out on [GitHub](https://github.com/Leonidas-maker/TheStudentMaster)!
+- **TheStudentMaster**: I've been working on this project for over a year now, it's a labor of love and innovation. Check it out on [GitHub](https://github.com/Leonidas-maker/TheStudentMaster)!
 
 ## 💻 Skills & Technologies
 
